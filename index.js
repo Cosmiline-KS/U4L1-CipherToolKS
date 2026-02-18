@@ -50,7 +50,7 @@ function Submit() {
   let counter = 0
   let newtext = ""
 
-  for (let i = 0; i < input.length; i++) {
+  for (let i = 0; i < input.textContent.length; i++) {
     while (normaltext[counter] != input.textContent[i]) {
       console.log(counter)
       counter ++
