@@ -43,8 +43,8 @@ function keyPress(id) {
 }
 function Submit() {
   console.log("hello")
-  let input = document.getElementsById("input")
-  let output = document.getElementsById("output")
+  let input = document.getElementById("input")
+  let output = document.getElementById("output")
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
   let cipher = "hijklmnopqrstuvwxyzabcdefg"
   let counter = 0
