@@ -42,6 +42,7 @@ function keyPress(id) {
   }
 }
 function Submit() {
+  console.log("hello")
   let input = document.getElementsByTagName("div")[34]
   let output = document.getElementsByTagName("div")[38]
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
@@ -57,7 +58,7 @@ function Submit() {
       textadd = (counter + 7)-26 
     }
     else {
-      textadd = counter
+      textadd = counter + 7
     }
     console.log(newtext)
     newtext = newtext + cipher[textadd]
