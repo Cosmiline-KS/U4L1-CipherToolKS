@@ -35,6 +35,20 @@ div{
     justify-content: center;
     text-align: center;
 }
+#en_de {
+  display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 50px;
+      height: 30px;
+      border: 2px, solid;
+      font-size: large;
+      margin: 5px;
+      padding: 5px;
+      position: absolute;
+      top: 50px;
+      left: 50px;
+}
 #input {
   display: flex;
     width: 20vw;
