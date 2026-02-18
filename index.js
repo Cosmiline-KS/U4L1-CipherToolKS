@@ -64,10 +64,10 @@ function Submit() {
       textadd = counter + 7
     }
     console.log(newtext)
-    newtext = newtext + cipher[textadd]
+    newtext = newtext + normaltext[textadd]
     textadd = 0
     counter = 0
   }
-  output = input
-  input = ""
+  output.textContent = input.textContent
+  input.textContent = ""
 }
