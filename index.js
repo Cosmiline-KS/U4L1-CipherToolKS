@@ -32,7 +32,7 @@ function genKeyboard(){
 
 }
 function keyPress(id) {
-  let input = document.getElementsByTagName("div")[34];
+  let input = document.getElementsByTagName("div")[44];
   if (id == "spacebar") {
     input.textContent = input.textContent + " "
   } 
@@ -42,8 +42,8 @@ function keyPress(id) {
 }
 function Submit() {
   console.log("hello")
-  let input = document.getElementsByTagName("div")[34]
-  let output = document.getElementsByTagName("div")[38]
+  let input = document.getElementsByTagName("div")[44]
+  let output = document.getElementsByTagName("div")[48]
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
   let cipher = "hijklmnopqrstuvwxyzabcdefg"
   let counter = 0
