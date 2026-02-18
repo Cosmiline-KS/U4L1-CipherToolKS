@@ -46,8 +46,7 @@ function Submit() {
   let input = document.getElementsByTagName("div")[46]
   let output = document.getElementsByTagName("div")[48]
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
-  input = input.textContent
-  output = output.textContent
+  
 
   let counter = 0
   let newtext = ""
@@ -68,6 +67,6 @@ function Submit() {
     textadd = 0
     counter = 0
   }
-  output = input
-  input = ""
+  output.textContent = input
+  input.textContent = ""
 }
