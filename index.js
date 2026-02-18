@@ -2,6 +2,7 @@ const alpha = "1234567890*qwertyuiop*asdfghjkl*zxcvbnm";
 const bodytag = document.getElementsByTagName("body")[0];
 var encrypt = true
 var counter = 0
+
 function genKeyboard(){
   for (let i=0; i < 5; i++){
     let newRow = document.createElement("div");
@@ -43,7 +44,7 @@ function keyPress(id) {
 function Submit() {
   console.log("hello")
   let input = document.getElementsByTagName("div")[44]
-  let output = document.getElementsByTagName("div")[48]
+  let output = document.getElementsByTagName("div")[49]
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
   let cipher = "hijklmnopqrstuvwxyzabcdefg"
   let counter = 0
