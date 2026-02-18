@@ -50,6 +50,7 @@ function Submitandconvert() {
   let newtext = ""
   for (let i = 0; i < input.length; i++) {
     while (normaltext[counter] != input[i]) {
+      console.log(counter)
         counter ++
     }
     if (counter + 7 <= 26) {
@@ -58,6 +59,7 @@ function Submitandconvert() {
     else {
       textadd = counter
     }
+    console.log(newtext)
     newtext = newtext + cipher[textadd]
     textadd = 0
     counter = 0
