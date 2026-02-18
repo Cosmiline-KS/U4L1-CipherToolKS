@@ -1,6 +1,6 @@
 const alpha = "qwertyuiop*asdfghjkl*zxcvbnm";
 const bodytag = document.getElementsByTagName("body")[0];
-
+var encrypt = true
 var counter = 0
 function genKeyboard(){
   for (let i=0; i < 4; i++){
@@ -41,9 +41,27 @@ function keyPress(id) {
     input.textContent = input.textContent + id
   }
 }
-function Submittext() {
+function Submitandconvert() {
   let input = document.getElementsByTagName("div")[34]
   let output = document.getElementsByTagName("div")[38]
-  output.textContent = input.textContent
+  let normaltext = "abcdefghijklmnopqrstuvwxyz"
+  let cipher = "hijklmnopqrstuvwxyzabcdefg"
+  let counter = 0
+  let newtext = ""
+  for (let i = 0; i < input.length; i++) {
+    while (normaltext[counter] != input[i]) {
+        counter ++
+    }
+    if (counter + 7 <= 26) {
+      textadd = (counter + 7)-26 
+    }
+    else {
+      textadd = counter
+    }
+    newtext = newtext + cipher[textadd]
+    textadd = 0
+    counter = 0
+  }
+  output.textContent = newtext
   input.textContent = ""
 }
