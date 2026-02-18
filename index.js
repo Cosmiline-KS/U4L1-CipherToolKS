@@ -68,6 +68,6 @@ function Submit() {
     textadd = 0
     counter = 0
   }
-  output.textContent = input.textContent
-  input.textContent = ""
+  output = input
+  input = ""
 }
