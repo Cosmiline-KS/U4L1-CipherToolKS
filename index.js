@@ -49,7 +49,7 @@ function Submit() {
 
   let counter = 0
   let newtext = ""
-  console.log(input, input.length)
+
   for (let i = 0; i < input.length; i++) {
     while (normaltext[counter] != input.textContent[i]) {
       console.log(counter)
