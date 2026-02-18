@@ -33,7 +33,7 @@ function genKeyboard(){
 
 }
 function keyPress(id) {
-  let input = document.getElementsByTagName("div")[45];
+  let input = document.getElementsByTagName("div")[46];
   if (id == "spacebar") {
     input.textContent = input.textContent + " "
   } 
