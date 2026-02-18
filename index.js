@@ -46,12 +46,12 @@ function Submit() {
   let input = document.getElementById("input")
   let output = document.getElementById("output")
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
-  let cipher = "hijklmnopqrstuvwxyzabcdefg"
+
   let counter = 0
   let newtext = ""
-  console.log(input, input.lenght)
+  console.log(input, input.length)
   for (let i = 0; i < input.length; i++) {
-    while (normaltext[counter] != input[i]) {
+    while (normaltext[counter] != input.textContent[i]) {
       console.log(counter)
       counter ++
     }
