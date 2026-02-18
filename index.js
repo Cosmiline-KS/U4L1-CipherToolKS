@@ -46,12 +46,14 @@ function Submit() {
   let input = document.getElementById("input")
   let output = document.getElementById("output")
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
+  input = input.textContent
+  output = output.textContent
 
   let counter = 0
   let newtext = ""
 
-  for (let i = 0; i < input.textContent.length; i++) {
-    while (normaltext[counter] != input.textContent[i]) {
+  for (let i = 0; i < input.length; i++) {
+    while (normaltext[counter] != input.le[i]) {
       console.log(counter)
       counter ++
     }
