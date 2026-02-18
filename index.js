@@ -63,11 +63,11 @@ function Submit() {
     else {
       textadd = counter + 7
     }
-    console.log(newtext)
+    
     newtext = newtext + normaltext[textadd]
     textadd = 0
     counter = 0
   }
-  output.textContent = input.textContent
-  input.textContent = ""
+  output = input
+  input = ""
 }
