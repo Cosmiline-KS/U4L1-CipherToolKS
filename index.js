@@ -41,7 +41,7 @@ function keyPress(id) {
     input.textContent = input.textContent + id
   }
 }
-function Submitandconvert() {
+function Submit() {
   let input = document.getElementsByTagName("div")[34]
   let output = document.getElementsByTagName("div")[38]
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
