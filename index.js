@@ -44,7 +44,7 @@ function keyPress(id) {
 function Submit() {
   console.log("hello")
   let input = document.getElementsByTagName("div")[46]
-  let output = document.getElementsByTagName("div")[49]
+  let output = document.getElementsByTagName("div")[50]
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
   
 
