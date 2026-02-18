@@ -52,15 +52,15 @@ function Submit() {
   for (let i = 0; i < input.length; i++) {
     while (normaltext[counter] != input[i]) {
       console.log(counter)
-        counter ++
+      counter ++
     }
-    if (counter + 7 <= 26) {
+    if (counter + 7 >= 26) {
       textadd = (counter + 7)-26 
     }
     else {
       textadd = counter + 7
     }
-    console.log(newtext)
+    console.log(newtext + "hi")
     newtext = newtext + cipher[textadd]
     textadd = 0
     counter = 0
