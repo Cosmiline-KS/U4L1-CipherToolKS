@@ -43,8 +43,8 @@ function keyPress(id) {
 }
 function Submit() {
   console.log("hello")
-  let input = document.getElementById("input")
-  let output = document.getElementById("output")
+  let input = document.getElementsByTagName("div")[46]
+  let output = document.getElementsByTagName("div")[48]
   let normaltext = "abcdefghijklmnopqrstuvwxyz"
   input = input.textContent
   output = output.textContent
@@ -53,7 +53,7 @@ function Submit() {
   let newtext = ""
 
   for (let i = 0; i < input.length; i++) {
-    while (normaltext[counter] != input.le[i]) {
+    while (normaltext[counter] != input.length[i]) {
       console.log(counter)
       counter ++
     }
