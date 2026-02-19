@@ -41,6 +41,18 @@ function keyPress(id) {
     input.textContent = input.textContent + id
   }
 }
+function Swap(id) {
+  if (encrypt = true) {
+    id.textContent = "Encrypt Text"
+    encrypt = false 
+    console.log("hello")
+  }
+  else {
+    id.textContent = "Decrypt Text"
+    encrypt = true
+    console.log("goobye")
+  }
+}
 function Submit() {
   console.log("hello")
   let input = document.getElementsByTagName("div")[46]
