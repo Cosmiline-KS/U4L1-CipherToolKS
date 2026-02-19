@@ -42,6 +42,7 @@ function keyPress(id) {
   }
 }
 function Swap(id) {
+  let id = document.getElementById(id);
   if (encrypt = true) {
     id.textContent = "Encrypt Text"
     encrypt = false 
