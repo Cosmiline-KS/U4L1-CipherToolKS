@@ -41,8 +41,8 @@ function keyPress(id) {
     input.textContent = input.textContent + id
   }
 }
-function Swap(div) {
-  let div = document.getElementById(div);
+function Swap(id) {
+  let div = document.getElementById(id);
   if (encrypt = true) {
     div.textContent = "Encrypt Text"
     encrypt = false 
