@@ -42,16 +42,17 @@ function keyPress(id) {
   }
 }
 function Swap(id) {
+  console.log("!!!!", encrypt)
   let div = document.getElementById(id);
-  if (encrypt = true) {
+  if (encrypt == true) {
     div.textContent = "Encrypt Text"
     encrypt = false 
-    console.log("hello")
+    console.log("hello", encrypt)
   }
   else {
     div.textContent = "Decrypt Text"
     encrypt = true
-    console.log("goobye")
+    console.log("goobye", encrypt)
   }
 }
 function Submit() {
